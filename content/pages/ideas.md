@@ -1,6 +1,7 @@
 Title: Ideas
 Author: Andrew Stewart
 Date: 2025-02-16
+Status: hidden
 Summary: I have ideas, lots bad, some good. When I remember, I write them down here.
 
 I have ideas, lots bad, some good. When I remember, I write them down here.  
